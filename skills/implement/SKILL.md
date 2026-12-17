@@ -1,7 +1,7 @@
 ---
 name: implement
 description: Take a ticket from scope to a prod-ready draft PR in any repo — implement, verify live, pass a local review loop and a fresh-eyes review, rebase, open the draft PR with a Verification section, move the ticket to In Review.
-argument-hint: [TICKET-ID or ticket URL] [extra instructions]
+argument-hint: '[TICKET-ID or ticket URL] [extra instructions]'
 disable-model-invocation: true
 ---
 

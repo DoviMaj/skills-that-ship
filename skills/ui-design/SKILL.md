@@ -1,7 +1,7 @@
 ---
 name: ui-design
 description: Design UI that looks made for its subject, not like a template. Use when designing or restyling a landing page, dashboard, app screen, mockup or prototype. For a new design with no look given, draws three different directions and lets the user choose before building.
-argument-hint: [what to design]
+argument-hint: '[what to design]'
 ---
 
 # UI design
