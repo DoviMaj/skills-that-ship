@@ -108,6 +108,7 @@ Then give a short summary in chat: the verdict, the top three issues, what to do
 
 ## Before finishing
 
+- [ ] The report opens with a TL;DR: the verdict, the main points and the action items in order, readable on its own in a minute
 - [ ] Commit and scope are stated
 - [ ] Security, maintainability and scale are each covered, or the gap is explained
 - [ ] Every issue has evidence, a consequence, a fix, an effort and a certainty label

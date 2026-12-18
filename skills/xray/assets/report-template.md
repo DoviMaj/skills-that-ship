@@ -1,5 +1,19 @@
 # Architecture review: <project>
 
+## TL;DR
+
+**<Verdict in one or two sentences.>**
+
+- **<Area or theme>:** <main point, one line each, about 3 to 6 in total>
+
+| When | Action | Issue | Effort |
+|---|---|---|---|
+| **Now** | <concrete action, starting with a verb> | 1 | Small |
+| **Next** | | | |
+| **Later** | | | |
+
+## About this review
+
 <One paragraph: what was reviewed, the commit and date, the focus, and what kind of review it is (reading and measuring, not a penetration or load test).>
 
 ## 1. Summary
