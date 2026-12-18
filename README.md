@@ -11,6 +11,7 @@
 | [`/review-loop`](skills/review-loop/README.md) | Reviews your branch, fixes what it finds, and repeats until the review approves |
 | [`/prove-it`](skills/prove-it/README.md) | Checks every claim in a PR description against real evidence |
 | [`/babysit`](skills/babysit/README.md) | Fixes a PR's checks and review comments, merges it, then updates the PRs stacked on it |
+| [`/xray`](skills/xray/README.md) | Reviews a whole codebase's architecture: security, maintainability and scale, with what to fix first |
 
 ## Install
 
@@ -24,6 +25,7 @@ cp -r skills-that-ship/skills/ui-design ~/.claude/skills/
 cp -r skills-that-ship/skills/review-loop ~/.claude/skills/
 cp -r skills-that-ship/skills/prove-it ~/.claude/skills/
 cp -r skills-that-ship/skills/babysit ~/.claude/skills/
+cp -r skills-that-ship/skills/xray ~/.claude/skills/
 ```
 
 Each skill's README covers its requirements and settings.
